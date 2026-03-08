@@ -1,0 +1,45 @@
+{
+ "intents": [
+  {
+   "tag": "greeting",
+   "patterns": ["Hi", "Hello", "Anyone there?", "Good day"],
+   "responses": ["Hello!", "Hi there, how can I help you?", "Greetings!"]
+  },
+
+  {
+   "tag": "admission",
+   "patterns": ["How can I get admission?", "Admission process", "How to apply"],
+   "responses": ["You can apply through the official college website or visit the admission office."]
+  },
+
+  {
+   "tag": "courses",
+   "patterns": ["What courses are available?", "Courses offered", "Programs available"],
+   "responses": ["We offer B.Tech, BCA, MCA, MBA and other programs."]
+  },
+
+  {
+   "tag": "fees",
+   "patterns": ["What is the fee?", "Course fees", "Fee structure"],
+   "responses": ["The fee depends on the course. Please check the official website for details."]
+  },
+
+  {
+   "tag": "hostel",
+   "patterns": ["Is hostel available?", "Hostel facility", "Do you have hostel"],
+   "responses": ["Yes, separate hostel facilities are available for boys and girls."]
+  },
+
+  {
+   "tag": "contact",
+   "patterns": ["Contact details", "Phone number", "How to contact college"],
+   "responses": ["You can contact us at 9876543210 or email info@college.com"]
+  },
+
+  {
+   "tag": "goodbye",
+   "patterns": ["Bye", "See you later", "Goodbye"],
+   "responses": ["Goodbye!", "Have a nice day!"]
+  }
+ ]
+}
